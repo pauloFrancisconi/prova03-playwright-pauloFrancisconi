@@ -8,7 +8,7 @@ export default class FarmaciaElements extends BaseElements {
   }
 
   getCampoNome(): Locator {
-    return this.page.locator('input[name="nome"]').nth(1);
+    return this.page.locator('input[name="Digiteseunome"]').nth(1);
   }
 
   getCampoEmail(): Locator {
